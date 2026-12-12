@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glow Beauty Salon, Lahore (Demo)</title>
+<meta name="description" content="Demo website: Glow Beauty Salon, Gulberg, Lahore. Services, prices and online booking.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#4A1D3F;--rose:#D9667A;--blush:#FBEEEC;--ink:#2B1B27;--muted:#76606F;--white:#fff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',system-ui,sans-serif;background:var(--blush);color:var(--ink);line-height:1.65}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15}
+a{color:inherit}
+.demo{background:var(--ink);color:#fff;text-align:center;font-size:.8rem;padding:7px 12px}
+.demo a{color:#F4C550}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;max-width:980px;margin:0 auto}
+nav b{font:400 1.5rem Marcellus,serif;color:var(--plum)}
+nav div{display:flex;gap:22px;font-size:.92rem}
+nav a{text-decoration:none}
+nav a:hover{color:var(--rose)}
+.hero{background:var(--plum);color:#fff;border-radius:0 0 50% 50%/0 0 60px 60px}
+.hero .wrap{padding:70px 22px 90px;display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.6rem)}
+.hero p{margin:18px 0 26px;max-width:42ch;color:#E9D3E1}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:.92rem;padding:13px 26px;border-radius:99px;background:var(--rose);color:#fff;border:0;cursor:pointer;font-family:inherit}
+.btn:hover,.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.card-hours{background:rgba(255,255,255,.1);border-radius:18px;padding:26px;font-size:.92rem}
+.card-hours h3{font-size:1.2rem;margin-bottom:10px}
+.card-hours div{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+section{padding:64px 0}
+h2.t{text-align:center;font-size:2rem;color:var(--plum);margin-bottom:34px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.svc{background:var(--white);border-radius:16px;padding:24px}
+.svc h3{font-size:1.2rem;color:var(--plum);margin-bottom:12px}
+.svc div{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed #E8D5D2;font-size:.94rem}
+.svc b{color:var(--rose);white-space:nowrap}
+.book{background:var(--white);border-radius:20px;max-width:520px;margin:0 auto;padding:30px}
+label{display:block;font-size:.8rem;font-weight:700;margin:14px 0 4px}
+input,select{width:100%;font:inherit;padding:11px 12px;border:1.5px solid #E8D5D2;border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus{outline:3px solid var(--rose);border-color:var(--plum)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.book .btn{width:100%;margin-top:22px}
+.note{text-align:center;color:var(--muted);font-size:.82rem;margin-top:12px}
+.visit{text-align:center;color:var(--muted)}
+.visit b{color:var(--plum)}
+footer{background:var(--plum);color:#E9D3E1;text-align:center;font-size:.85rem;padding:26px 16px}
+footer a{color:#F4C550}
+@media (max-width:720px){.hero .wrap{grid-template-columns:1fr;padding-bottom:70px}nav div{gap:14px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo">Demo website made by <a href="index.html">Muhammad Hasnat</a>. Salon name, prices and details are examples.</div>
+
+<nav><b>Glow</b><div><a href="#services">Services</a><a href="#book">Book</a><a href="#visit">Visit</a></div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>Look good. Feel like yourself.</h1>
+    <p>Hair, skin and bridal services in Gulberg, Lahore. Book your appointment online in one minute.</p>
+    <a class="btn" href="#book">Book an appointment</a>
+  </div>
+  <div class="card-hours">
+    <h3>Opening hours</h3>
+    <div><span>Monday to Saturday</span><span>11 am to 9 pm</span></div>
+    <div><span>Sunday</span><span>2 pm to 8 pm</span></div>
+    <div style="border:0"><span>Bridal</span><span>By appointment</span></div>
+  </div>
+</div></header>
+
+<section id="services"><div class="wrap">
+  <h2 class="t">Services and prices</h2>
+  <div class="services">
+    <div class="svc"><h3>Hair</h3><div><span>Haircut</span><b>Rs 1,500</b></div><div><span>Hair color</span><b>Rs 4,500</b></div><div><span>Keratin treatment</span><b>Rs 9,000</b></div></div>
+    <div class="svc"><h3>Skin</h3><div><span>Basic facial</span><b>Rs 2,500</b></div><div><span>Deep cleansing</span><b>Rs 3,500</b></div><div><span>Threading</span><b>Rs 300</b></div></div>
+    <div class="svc"><h3>Bridal and party</h3><div><span>Party makeup</span><b>Rs 8,000</b></div><div><span>Bridal makeup</span><b>Rs 35,000</b></div><div><span>Mehndi</span><b>Rs 3,000</b></div></div>
+  </div>
+</div></section>
+
+<section id="book"><div class="wrap">
+  <h2 class="t">Book online</h2>
+  <form class="book" id="f">
+    <label for="n">Your name</label><input id="n" required>
+    <label for="s">Service</label>
+    <select id="s"><option>Haircut</option><option>Hair color</option><option>Keratin treatment</option><option>Facial</option><option>Party makeup</option><option>Bridal makeup</option></select>
+    <div class="row"><div><label for="d">Day</label><input id="d" type="date" required></div><div><label for="t">Time</label><input id="t" type="time" value="14:00" required></div></div>
+    <button class="btn" type="submit">Send on WhatsApp</button>
+    <p class="note">We confirm your booking on WhatsApp.</p>
+  </form>
+</div></section>
+
+<section id="visit" class="visit"><div class="wrap">
+  <h2 class="t">Visit us</h2>
+  <p><b>Glow Beauty Salon</b><br>Block N, Gulberg III, Lahore<br>WhatsApp: 0309 7287412</p>
+</div></section>
+
+<footer>Demo website by <a href="index.html">Muhammad Hasnat</a>. Want one for your salon? <a href="https://wa.me/923097287412">Message me on WhatsApp</a>.</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var m='Hi, I want to book '+s.value+' on '+d.value+' at '+t.value+'. Name: '+n.value;
+  window.location.href='https://wa.me/923097287412?text='+encodeURIComponent(m);
+});
+</script>
+</body>
+</html>
